@@ -1,0 +1,1 @@
+import './style.css'; import type {Metadata} from 'next'; export const metadata:Metadata={title:'Elrova — À vos côtés',description:'Une intelligence pensée pour le monde réel.'}; export default function Layout({children}:{children:React.ReactNode}){return <html lang="fr"><body>{children}</body></html>}
